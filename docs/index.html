@@ -1,175 +1,59 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Факты про котов</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #111827;
-      --text: #e5e7eb;
-      --muted: #9ca3af;
-      --accent: #22c55e;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      background: radial-gradient(900px 600px at 20% 10%, #1f2937, var(--bg));
-      color: var(--text);
-      line-height: 1.5;
-      padding: 24px;
-    }
-    .wrap { max-width: 900px; margin: 0 auto; }
-    header {
-      display: flex; gap: 14px; align-items: center; justify-content: space-between;
-      margin-bottom: 18px;
-    }
-    h1 { margin: 0; font-size: 28px; letter-spacing: .2px; }
-    .note { margin: 6px 0 0; color: var(--muted); }
-    .badge {
-      padding: 8px 12px;
-      border: 1px solid rgba(255,255,255,.12);
-      border-radius: 999px;
-      background: rgba(17,24,39,.55);
-      color: var(--muted);
-      font-size: 14px;
-      white-space: nowrap;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-    }
-    .card {
-      background: rgba(17,24,39,.75);
-      border: 1px solid rgba(255,255,255,.10);
-      border-radius: 16px;
-      padding: 16px;
-      box-shadow: 0 10px 25px rgba(0,0,0,.25);
-      backdrop-filter: blur(6px);
-    }
-    .card h2 { margin: 0 0 8px; font-size: 18px; }
-    .card p { margin: 0; color: var(--muted); }
-    .controls {
-      margin: 16px 0 10px;
-      display: flex; gap: 10px; flex-wrap: wrap;
-      align-items: center; justify-content: space-between;
-    }
-    button {
-      border: 1px solid rgba(255,255,255,.14);
-      background: rgba(17,24,39,.55);
-      color: var(--text);
-      border-radius: 12px;
-      padding: 10px 12px;
-      cursor: pointer;
-      transition: transform .08s ease, border-color .2s ease;
-    }
-    button:hover { border-color: rgba(34,197,94,.55); }
-    button:active { transform: translateY(1px); }
-    .factline {
-      margin-top: 12px;
-      padding: 12px 14px;
-      border-radius: 14px;
-      border: 1px solid rgba(34,197,94,.35);
-      background: rgba(34,197,94,.10);
-    }
-    .factline b { color: var(--accent); }
-    footer { margin-top: 18px; color: var(--muted); font-size: 13px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Портфолио Андрея Лелло: образовательные проекты, преподавание информатики и программирование.">
+<meta name="theme-color" content="#f5f2ea">
+<title>Андрей Лелло — портфолио</title>
+<style>
+:root{--paper:#f5f2ea;--ink:#252c26;--muted:#62695f;--accent:#375e44;--line:#cbcfc3;--white:#fdfbf5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:3px solid #a95029;outline-offset:4px}a:hover{color:var(--accent)}.wrap{width:min(1120px,calc(100% - 64px));margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;border-bottom:1px solid var(--line);font-size:14px}.brand{font-weight:800;letter-spacing:-.03em}.brand span{color:var(--accent)}nav{display:flex;gap:24px;flex-wrap:wrap}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 240px;gap:64px;align-items:center;padding:76px 0 64px;border-bottom:1px solid var(--line)}.eyebrow{font-size:13px;font-weight:650;color:var(--accent);margin-bottom:20px;letter-spacing:.08em;text-transform:uppercase}
+h1,h2,h3,p{margin:0}h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(54px,8vw,108px);line-height:.96;letter-spacing:-.065em}h1 span{display:block;font:400 clamp(22px,3vw,34px)/1.4 system-ui,sans-serif;letter-spacing:-.045em;color:var(--muted);margin-top:20px}.intro{font-size:clamp(17px,2vw,20px);max-width:660px;margin:22px 0 26px;color:var(--muted)}.buttons{display:flex;gap:14px;flex-wrap:wrap}.button{background:var(--accent);color:white;padding:11px 18px;font-weight:600;display:inline-flex;gap:18px;align-items:center}.button:hover{background:#244430;color:white}.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.secondary:hover{background:var(--white);color:var(--accent)}
+.portrait{margin:0;padding:12px;border:1px solid var(--line);background:var(--white);transform:rotate(2deg)}.portrait img{width:100%;aspect-ratio:1;display:block;object-fit:cover;background:#d7ded1}.portrait figcaption{font-size:12px;color:var(--muted);text-align:center;padding:12px 0 2px}
+.section{padding:42px 0;border-bottom:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:22px}h2{font-size:clamp(28px,4vw,40px);font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em} .head p{font-size:14px;color:var(--muted)}
+.feature{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);min-width:0}.visual{height:134px;display:flex;justify-content:center;align-items:center;overflow:hidden;font-family:ui-monospace,Menlo,monospace;font-size:clamp(28px,4vw,46px);font-weight:700;letter-spacing:-.09em}.game{background:#252b33;color:#d9f58c}.python{background:#e5ba65;color:#292b26}.git{background:#375e44;color:#fff4d6}.content{flex:1;padding:20px;display:flex;flex-direction:column}.cat{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:8px}.content h3{line-height:1.2;font-size:22px;letter-spacing:-.04em;margin-bottom:10px}.content p{font-size:14px;color:var(--muted);margin-bottom:20px}.links{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;font-size:14px;font-weight:650}.links a:first-child{color:var(--accent)}.links a:hover{text-decoration:underline}.links a:last-child{color:var(--muted);font-size:12px}
+.group{display:grid;grid-template-columns:250px 1fr;gap:28px;padding:28px 0;border-top:1px solid var(--line)}.group h3{font-size:20px;letter-spacing:-.035em}.group p{font-size:14px;color:var(--muted);margin-top:7px}.list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}.list li a{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.list strong{display:block;font-size:15px;line-height:1.35}.list small{color:var(--muted);display:block;font-size:12px;line-height:1.5;margin-top:3px}.arr{color:var(--accent);font-size:18px}.list a:hover strong{text-decoration:underline}
+footer{padding:28px 0 54px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted)}footer a{text-decoration:underline}
+@media(max-width:850px){.hero{grid-template-columns:1fr 180px;gap:24px;padding:48px 0}.feature{grid-template-columns:1fr}.card{display:grid;grid-template-columns:140px 1fr}.visual{height:100%;min-height:140px}.group{grid-template-columns:1fr;gap:10px}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}header{align-items:flex-start;flex-direction:column;gap:10px;padding:16px 0}nav{gap:16px}.hero{grid-template-columns:1fr;padding:38px 0 32px;gap:24px}.portrait{width:140px;grid-row:1;transform:none}.portrait figcaption{font-size:10px}h1{font-size:54px}.head{display:block}.head p{margin-top:4px}.card{grid-template-columns:1fr}.visual{height:95px;min-height:0}.section{padding:28px 0}.list{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
-<body>
-  <div class="wrap">
-    <header>
-      <div>
-        <h1>Факты про котов 🐾</h1>
-        <p class="note">Простая HTML-страница: карточки + кнопка “случайный факт”.</p>
-      </div>
-      <div class="badge" id="countBadge">Фактов: 0</div>
-    </header>
-
-    <div class="controls">
-      <button id="randomBtn" type="button">Показать случайный факт</button>
-      <button id="toggleBtn" type="button">Скрыть/показать карточки</button>
-    </div>
-
-    <div class="factline" id="randomFactBox" aria-live="polite">
-      <b>Случайный факт:</b> нажми кнопку выше 🙂
-    </div>
-
-    <main class="grid" id="factsGrid">
-      <!-- Карточки будут добавлены скриптом -->
-    </main>
-
-    <footer>
-      Подсказка: сохрани как <code>cats.html</code> и открой в браузере.
-    </footer>
-  </div>
-
-  <script>
-    const facts = [
-      {
-        title: "Усы — «сенсоры»",
-        text: "Вибриссы помогают коту ориентироваться и оценивать расстояния, особенно в темноте."
-      },
-      {
-        title: "Мурлыканье",
-        text: "Коты мурлычут не только от удовольствия — иногда так они успокаиваются или снимают стресс."
-      },
-      {
-        title: "Сон чемпиона",
-        text: "В среднем коты спят значительную часть суток и часто активнее всего утром и вечером."
-      },
-      {
-        title: "Прыжки",
-        text: "Коты отлично прыгают благодаря сильным задним лапам и гибкому позвоночнику."
-      },
-      {
-        title: "Уши-радар",
-        text: "Кошачьи уши могут поворачиваться, чтобы точнее «ловить» звук и определять его источник."
-      },
-      {
-        title: "Зрение",
-        text: "Коты хорошо видят при слабом освещении, но хуже различают мелкие детали на очень близком расстоянии."
-      }
-    ];
-
-    const grid = document.getElementById("factsGrid");
-    const badge = document.getElementById("countBadge");
-    const randomBtn = document.getElementById("randomBtn");
-    const toggleBtn = document.getElementById("toggleBtn");
-    const randomBox = document.getElementById("randomFactBox");
-
-    function renderCards() {
-      grid.innerHTML = "";
-      facts.forEach((f) => {
-        const card = document.createElement("section");
-        card.className = "card";
-        card.innerHTML = `<h2>${f.title}</h2><p>${f.text}</p>`;
-        grid.appendChild(card);
-      });
-      badge.textContent = `Фактов: ${facts.length}`;
-    }
-
-    function showRandomFact() {
-      const i = Math.floor(Math.random() * facts.length);
-      randomBox.innerHTML = `<b>Случайный факт:</b> ${facts[i].text}`;
-    }
-
-    let gridVisible = true;
-    function toggleGrid() {
-      gridVisible = !gridVisible;
-      grid.style.display = gridVisible ? "grid" : "none";
-      toggleBtn.textContent = gridVisible ? "Скрыть карточки" : "Показать карточки";
-    }
-
-    renderCards();
-    toggleBtn.textContent = "Скрыть карточки";
-
-    randomBtn.addEventListener("click", showRandomFact);
-    toggleBtn.addEventListener("click", toggleGrid);
-  </script>
-</body>
-</html>
+<body><div class="wrap">
+<header><a class="brand" href="#">Андрей Лелло<span>.</span></a><nav aria-label="Навигация"><a href="#projects">Проекты</a><a href="#archive">Архив</a><a href="https://github.com/Artomaniia" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="name">
+<div><p class="eyebrow">Образование · Информатика · Разработка</p><h1 id="name">Андрей<br>Лелло<span>Лелло Андрей Евгеньевич</span></h1><p class="intro">Преподаю информатику, разрабатываю учебные материалы и цифровые инструменты. Здесь собраны мои проекты, работы и эксперименты — от подготовки к экзаменам до программирования.</p><div class="buttons"><a class="button" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/Artomaniia" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div></div>
+<figure class="portrait"><img src="https://avatars.githubusercontent.com/u/214528260?v=4" alt="Аватар Андрея Лелло на GitHub" width="216" height="216"><figcaption>@Artomaniia</figcaption></figure>
+</section>
+<section class="section" id="projects"><div class="head"><h2>Главные проекты</h2><p>Интерактивные сайты и учебные ресурсы</p></div><div class="feature">
+<article class="card"><div class="visual git" aria-hidden="true">git&nbsp;start_</div><div class="content"><p class="cat">Образование · программирование</p><h3>GitStart</h3><p>Интерактивный практический курс Git и GitHub с нуля для студентов. Windows и VS Code.</p><div class="links"><a href="https://artomaniia.github.io/gitstart/" target="_blank" rel="noopener">Открыть сайт ↗</a><a href="https://github.com/Artomaniia/gitstart" target="_blank" rel="noopener">Исходники</a></div></div></article>
+<article class="card"><div class="visual python" aria-hidden="true">>>> python</div><div class="content"><p class="cat">Работа · ПРОСТО</p><h3>Программы для информатики</h3><p>Инструкция по установке Python, OpenIDE и LibreOffice для подготовки к экзаменам.</p><div class="links"><a href="https://artomaniia.github.io/prosto_inf_ege_python/" target="_blank" rel="noopener">Открыть сайт ↗</a><a href="https://github.com/Artomaniia/prosto_inf_ege_python" target="_blank" rel="noopener">Исходники</a></div></div></article>
+<article class="card"><div class="visual game" aria-hidden="true">100 200 300</div><div class="content"><p class="cat">Работа · образовательная игра</p><h3>Своя игра — ОГЭ</h3><p>Командная викторина по заданиям 1–10 ОГЭ по информатике для 2–8 команд.</p><div class="links"><a href="https://artomaniia.github.io/prosto-oge-game/" target="_blank" rel="noopener">Играть ↗</a><a href="https://github.com/Artomaniia/prosto-oge-game" target="_blank" rel="noopener">Исходники</a></div></div></article>
+</div></section>
+<section class="section" id="archive"><div class="head"><h2>Архив работ</h2><p>Публичные репозитории и учебные проекты</p></div>
+<div class="group"><div><h3>Работа и методика</h3><p>Разработки для образовательного центра ПРОСТО.</p></div><ul class="list"><li><a href="https://github.com/Artomaniia/prosto" target="_blank" rel="noopener"><span><strong>ПРОСТО</strong><small>Материалы и разработки для образовательного центра.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/prosto_site" target="_blank" rel="noopener"><span><strong>Сайт ПРОСТО</strong><small>Веб-проект образовательного центра.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/russian_prosto_bot" target="_blank" rel="noopener"><span><strong>Бот для тренировки ударений</strong><small>Telegram-бот для практики русского языка.</small></span><span class="arr">↗</span></a></li></ul></div>
+<div class="group"><div><h3>Образовательная деятельность</h3><p>Университет, учебные работы и практики.</p></div><ul class="list"><li><a href="https://github.com/Artomaniia/History_ai" target="_blank" rel="noopener"><span><strong>История искусственного интеллекта</strong><small>Доклады и материалы учебной группы.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/prog_herzen" target="_blank" rel="noopener"><span><strong>Программирование в Герценовском университете</strong><small>Учебные материалы и код на Python.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/practic_SPASK_Lello" target="_blank" rel="noopener"><span><strong>Практика в СПАСК</strong><small>Материалы производственной практики.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/practice_3_kurs_osen" target="_blank" rel="noopener"><span><strong>Осенняя практика</strong><small>Материалы практики третьего курса.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/practic_lello_summer_2026" target="_blank" rel="noopener"><span><strong>Летняя практика 2026</strong><small>Отчёт по практике в РГПУ им. А. И. Герцена.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/practice_in_cbs_2025" target="_blank" rel="noopener"><span><strong>Практика в ЦБС</strong><small>Отчёты по эксплуатационной практике.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/practic_ispo_lello" target="_blank" rel="noopener"><span><strong>Практика в ИСПО</strong><small>Материалы практики.</small></span><span class="arr">↗</span></a></li></ul></div>
+<div class="group"><div><h3>Программирование</h3><p>Код, инструменты и самостоятельные эксперименты.</p></div><ul class="list"><li><a href="https://github.com/Artomaniia/uv_proetry" target="_blank" rel="noopener"><span><strong>uv и Poetry</strong><small>Инструменты для работы с Python.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/schedule_backend" target="_blank" rel="noopener"><span><strong>Расписание — backend</strong><small>Серверная часть проекта расписания.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/programming_portfolio_site" target="_blank" rel="noopener"><span><strong>Портфолио по программированию</strong><small>Учебное портфолио.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/portfolio_bd_2026_summer" target="_blank" rel="noopener"><span><strong>Портфолио по базам данных</strong><small>Учебные работы по базам данных.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/lab_redis" target="_blank" rel="noopener"><span><strong>Redis</strong><small>Итоговое задание по базам данных.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/2ob_POO" target="_blank" rel="noopener"><span><strong>2об ПОО</strong><small>Репозиторий учебной группы.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/decorator_teor" target="_blank" rel="noopener"><span><strong>Декораторы</strong><small>Материалы по Python.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/demo_323" target="_blank" rel="noopener"><span><strong>Demo 323</strong><small>Веб-эксперимент.</small></span><span class="arr">↗</span></a></li>
+<li><a href="https://github.com/Artomaniia/counter_deploy" target="_blank" rel="noopener"><span><strong>Counter Deploy</strong><small>Проект развёртывания.</small></span><span class="arr">↗</span></a></li><li><a href="https://github.com/Artomaniia/artomaniia.github.io/commit/d60b5108189afa0943d0782ca628964a456e3d1d" target="_blank" rel="noopener"><span><strong>Факты про котов</strong><small>Ранний HTML-эксперимент · архив кода.</small></span><span class="arr">↗</span></a></li></ul></div>
+</section>
+</main><footer><span>© 2026 Андрей Лелло</span><a href="https://github.com/Artomaniia?tab=repositories" target="_blank" rel="noopener">Все репозитории на GitHub ↗</a></footer>
+</div></body></html>
